@@ -1,0 +1,1 @@
+import React from "react"; const AdminSettings = () => (<div className="container" style={{ padding: "2rem 0" }}><h1>Settings</h1><p>Configure your store settings here.</p></div>); export default AdminSettings;

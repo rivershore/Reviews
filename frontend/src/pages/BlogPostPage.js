@@ -1,0 +1,1 @@
+import React from "react"; import { Link } from "react-router-dom"; const BlogPostPage = () => (<div className="container" style={{ padding: "4rem 0", textAlign: "center" }}><h1>Blog Post</h1><p>This page is under construction.</p><Link to="/" className="btn btn-primary">Go Home</Link></div>); export default BlogPostPage;
