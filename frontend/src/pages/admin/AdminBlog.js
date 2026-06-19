@@ -1,0 +1,1 @@
+import React from "react"; const AdminBlog = () => (<div className="container" style={{ padding: "2rem 0" }}><h1>Blog Management</h1><p>Manage your blog posts here.</p></div>); export default AdminBlog;

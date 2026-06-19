@@ -1,0 +1,1 @@
+import React from "react"; const AdminProducts = () => (<div className="container" style={{ padding: "2rem 0" }}><h1>Product Management</h1><p>Manage your products here.</p></div>); export default AdminProducts;

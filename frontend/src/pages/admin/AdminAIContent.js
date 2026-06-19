@@ -1,0 +1,1 @@
+import React from "react"; const AdminAIContent = () => (<div className="container" style={{ padding: "2rem 0" }}><h1>AI Content Generator</h1><p>Generate AI content for your products.</p></div>); export default AdminAIContent;
